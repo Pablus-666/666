@@ -1,10 +1,13 @@
-S = 0 
-n = 1
+# S = 0 
+# n = 1
+# user = int(input())
 
-while S < 500:
-    S = s + n 
-    n = n + 1
-    print ("Ёще считаю")
+# while S < user:
+#     S = S + n 
+#     n = n + 1
+#     print (S + n)
 
-print("Сумма равна: ", S)
-print("Количество числен: ", n-1)
+# print("Сумма равна: ", S)
+# print("Количество числен: ", n-1)
+
+
